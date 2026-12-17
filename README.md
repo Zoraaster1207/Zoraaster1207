@@ -50,11 +50,9 @@ I'm interested in how a local agent should respond when many asynchronous events
 | **2025** | Shaanxi division second prize · 16th Lanqiao Cup, Python Programming, University Group A |
 | **2025** | Regional third prize · 8th China Collegiate Intelligent Robot Creativity Competition, service robot team |
 | **2025** | 36th Spark Cup (星火杯) · School of Artificial Intelligence round: first prize in gesture recognition and second prize in face-swap detection; main competition, Invention and Making category: second and third prizes; LLM Agent special track: third prize |
-
-### Additional Honors
-
-- **2026 · First prize** · 7th University Student Financial Literacy Competition (第七届大学生财经素养大赛)
-- **2026 · First prize, university student division** · 5th National Student Scientific Literacy Outreach Event (第五届全国学生科学素质知识科普活动)
+| **2026** | First prize · 7th University Student Financial Literacy Competition (第七届大学生财经素养大赛) |
+| **2026** | First prize, university student division · 5th National Student Scientific Literacy Outreach Event (第五届全国学生科学素质知识科普活动) |
+| **2025** | **IITC Job Capability Certification** · Industrial Internet Platform Development Engineer (工业互联网平台开发工程师), issued by 工业和信息化部人才交流中心 (Aug 2025) |
 
 **Tools:** Python, PyTorch, OpenCV, Linux, ONNX, TensorRT, OpenVINO, Coze, RAGFlow  
 [Prototypical learning reading list (fork)](https://github.com/Zoraaster1207/Paper-List-for-Prototypical-Learning)

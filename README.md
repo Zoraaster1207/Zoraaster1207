@@ -1,0 +1,55 @@
+<div align="center">
+
+# Huangxing Lin · 林煌星
+
+**AI Systems · Multimodal Generation · Inference Engineering**
+
+AI undergraduate at Xidian University · Alibaba Tmall Campus AI internship · Kaggle Bronze
+
+[Experience](#experience) · [Selected Work](#selected-work) · [Honors](#honors)
+
+</div>
+
+---
+
+I build and evaluate AI systems, from multimodal motion generation to vision models running on constrained hardware. I care about measuring where a system actually improves: output quality, end-to-end latency, and the cost of inference.
+
+### Open-source direction · Personal Agent systems
+
+I'm interested in how a local agent should respond when many asynchronous events arrive at once and inference capacity is limited. One experiment I'd like to run is to replay the same mix of routine and urgent events against a baseline that calls the model for every event, then test whether priority routing and deduplication reduce token use and interruptions without missing important alerts. I'd compare alert recall, false alarms, and P95 response latency.
+
+## Experience
+
+- **Alibaba Tmall Campus · AI Intern** (Jul–Sep 2026)  
+  Worked on product recognition for smart retail. Built a two-stage detection and classification pipeline and benchmarked FP16 and INT8 deployment paths across ONNX, TensorRT, and OpenVINO.
+- **Key Laboratory of Intelligent Perception and Image Understanding, Xidian University · Generative AI Research** (May 2025–May 2026)  
+  Explored diffusion-based human motion generation conditioned on text, speech, and music. Focused on multimodal conditioning, model design, and evaluation.
+
+## Selected Work
+
+| Project | What I worked on |
+| :--- | :--- |
+| **Lightweight gesture recognition** | Led a 19-class edge vision project. Used channel pruning and quantization-aware training, then measured the speed–accuracy trade-off. |
+| **Digital mural restoration · 壁语千载·AI续章** | Contributed to damage segmentation, multimodal fusion, and diffusion-based restoration design. Led technical materials and presentation integration for the team. |
+| **ROS service robot · 智行 Mini** | Integrated and debugged route control, zone recognition, and item delivery with the team. |
+| **Zoraaster · Conversational agent** | Built a multi-turn course project with Coze and Qwen, connecting knowledge retrieval, dialogue workflows, and referral logic. |
+
+## Education
+
+- **Xidian University (西安电子科技大学)** · Undergraduate in Artificial Intelligence, 2024–2028 (expected).
+- **University of Cambridge summer programme**, 2025 · Studied interpretable vision and prototype-based learning, with project work on PIP-Net and local visual prototypes.
+
+## Honors
+
+| Year | Recognition |
+| :--- | :--- |
+| **2026** | **Bronze · Kaggle NVIDIA Nemotron Model Reasoning Challenge** |
+| **2026** | University-level second prize · Xidian Challenge Cup (挑战杯), mural restoration team |
+| **2026** | School-level grand prize · 37th Spark Cup (星火杯), mural restoration team |
+| **2026** | Preliminary-round first prize · 2nd University Student AI Application and Innovation Competition |
+| **2025** | Shaanxi division second prize · 16th Lanqiao Cup, Python Programming, University Group A |
+| **2025** | Regional third prize · 8th China Collegiate Intelligent Robot Creativity Competition, service robot team |
+| **2025** | 36th Spark Cup · School-level first prize in gesture recognition and second prize in face-swap detection; third prize in the LLM Agent special track |
+
+**Tools:** Python, PyTorch, OpenCV, Linux, ONNX, TensorRT, OpenVINO, Coze, RAGFlow  
+[Prototypical learning reading list (fork)](https://github.com/Zoraaster1207/Paper-List-for-Prototypical-Learning)

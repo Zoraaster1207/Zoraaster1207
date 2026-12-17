@@ -6,6 +6,16 @@
 
 AI undergraduate at Xidian University · Alibaba Tmall Campus AI internship · Kaggle Bronze
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/PyTorch-BC3829?style=flat-square&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/OpenCV-343C83?style=flat-square&amp;logo=opencv&amp;logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/ONNX-244D64?style=flat-square&amp;logo=onnx&amp;logoColor=white" alt="ONNX">
+  <img src="https://img.shields.io/badge/TensorRT-466900?style=flat-square&amp;logo=nvidia&amp;logoColor=white" alt="TensorRT">
+  <img src="https://img.shields.io/badge/OpenVINO-0068B5?style=flat-square&amp;logo=intel&amp;logoColor=white" alt="OpenVINO">
+</p>
+
 [Research](#research) · [Experience](#experience) · [Projects](#selected-work) · [Open Source](#open-source-contributions) · [Education](#education) · [Honors](#honors)
 
 <img src="./giyu-header.jpg" width="780" alt="Indigo ink-wash fan art of Giyu Tomioka from Demon Slayer, framed by rolling waves">

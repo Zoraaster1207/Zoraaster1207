@@ -43,13 +43,18 @@ I'm interested in how a local agent should respond when many asynchronous events
 
 | Year | Recognition |
 | :--- | :--- |
-| **2026** | **Bronze · Kaggle NVIDIA Nemotron Model Reasoning Challenge** |
-| **2026** | University-level second prize · Xidian Challenge Cup (挑战杯), mural restoration team |
-| **2026** | School-level grand prize · 37th Spark Cup (星火杯), mural restoration team |
+| **2026** | **Bronze · Kaggle NVIDIA Nemotron Model Reasoning Challenge** · 329th of 4,182 teams worldwide (top 7.9%) |
+| **2026** | University-round second prize · Xidian University Challenge Cup Entrepreneurship Competition (挑战杯), New Consumption and Cultural Creativity track, 《壁语千载·AI续章》 team |
+| **2026** | Grand prize · 37th Spark Cup / 2026 Challenge Cup, School of Artificial Intelligence round (人工智能学院院赛), 《壁语千载·AI续章》 team |
 | **2026** | Preliminary-round first prize · 2nd University Student AI Application and Innovation Competition |
 | **2025** | Shaanxi division second prize · 16th Lanqiao Cup, Python Programming, University Group A |
 | **2025** | Regional third prize · 8th China Collegiate Intelligent Robot Creativity Competition, service robot team |
-| **2025** | 36th Spark Cup · School-level first prize in gesture recognition and second prize in face-swap detection; third prize in the LLM Agent special track |
+| **2025** | 36th Spark Cup (星火杯) · School of Artificial Intelligence round: first prize in gesture recognition and second prize in face-swap detection; main competition, Invention and Making category: second and third prizes; LLM Agent special track: third prize |
+
+### Additional Honors
+
+- **2026 · First prize** · 7th University Student Financial Literacy Competition (第七届大学生财经素养大赛)
+- **2026 · First prize, university student division** · 5th National Student Scientific Literacy Outreach Event (第五届全国学生科学素质知识科普活动)
 
 **Tools:** Python, PyTorch, OpenCV, Linux, ONNX, TensorRT, OpenVINO, Coze, RAGFlow  
 [Prototypical learning reading list (fork)](https://github.com/Zoraaster1207/Paper-List-for-Prototypical-Learning)

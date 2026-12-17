@@ -6,7 +6,7 @@
 
 AI undergraduate at Xidian University · Alibaba Tmall Campus AI internship · Kaggle Bronze
 
-[Research](#research) · [Experience](#experience) · [Selected Work](#selected-work) · [Honors](#honors)
+[Research](#research) · [Experience](#experience) · [Selected Work](#selected-work) · [Open Source](#open-source-contributions) · [Honors](#honors)
 
 </div>
 
@@ -38,6 +38,11 @@ I'm interested in how a local agent should respond when many asynchronous events
 | **Digital mural restoration · 壁语千载·AI续章** | Contributed to damage segmentation, multimodal fusion, and diffusion-based restoration design. Led technical materials and presentation integration for the team. |
 | **ROS service robot · 智行 Mini** | Integrated and debugged route control, zone recognition, and item delivery with the team. |
 | **Zoraaster · Conversational agent** | Built a multi-turn course project with Coze and Qwen, connecting knowledge retrieval, dialogue workflows, and referral logic. |
+
+## Open Source Contributions
+
+**Contributor** · [Paper List for Prototypical Learning](https://github.com/BeistMedAI/Paper-List-for-Prototypical-Learning)  
+A curated literature collection on prototypical learning. I am credited as Huangxing Lin in the upstream project’s contributor list.
 
 ## Education
 

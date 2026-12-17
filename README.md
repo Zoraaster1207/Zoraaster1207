@@ -19,10 +19,6 @@ AI undergraduate at Xidian University · Alibaba Tmall Campus AI internship · K
 - **Real-time multimodal avatar generation.** I study how to generate continuous avatar motion from speech, music, and text, with an emphasis on low latency and smooth transitions as the input changes.
 - **AI infrastructure for agent workloads.** I study how to make inference for multi-turn agents more efficient, with an emphasis on runtime scheduling, cache reuse, and reproducible latency and throughput measurements.
 
-### Open-source direction · Personal Agent systems
-
-I'm interested in how a local agent should respond when many asynchronous events arrive at once and inference capacity is limited. One experiment I'd like to run is to replay the same mix of routine and urgent events against a baseline that calls the model for every event, then test whether priority routing and deduplication reduce token use and interruptions without missing important alerts. I'd compare alert recall, false alarms, and P95 response latency.
-
 ## Experience
 
 - **Alibaba Tmall Campus · AI Intern** (Jul–Sep 2026)  

@@ -6,7 +6,9 @@
 
 AI undergraduate at Xidian University · Alibaba Tmall Campus AI internship · Kaggle Bronze
 
-[Research](#research) · [Experience](#experience) · [Selected Work](#selected-work) · [Open Source](#open-source-contributions) · [Honors](#honors)
+[Research](#research) · [Experience](#experience) · [Projects](#selected-work) · [Open Source](#open-source-contributions) · [Education](#education) · [Honors](#honors)
+
+<img src="./giyu-header.jpg" width="780" alt="Indigo ink-wash fan art of Giyu Tomioka from Demon Slayer, framed by rolling waves">
 
 </div>
 

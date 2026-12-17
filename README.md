@@ -6,13 +6,18 @@
 
 AI undergraduate at Xidian University · Alibaba Tmall Campus AI internship · Kaggle Bronze
 
-[Experience](#experience) · [Selected Work](#selected-work) · [Honors](#honors)
+[Research](#research) · [Experience](#experience) · [Selected Work](#selected-work) · [Honors](#honors)
 
 </div>
 
 ---
 
-I build and evaluate AI systems, from multimodal motion generation to vision models running on constrained hardware. I care about measuring where a system actually improves: output quality, end-to-end latency, and the cost of inference.
+## Research
+
+**Interests:** Digital humans · Embodied AI · AI infrastructure · Generative AI · World models
+
+- **Real-time multimodal avatar generation.** I study how to generate continuous avatar motion from speech, music, and text, with an emphasis on low latency and smooth transitions as the input changes.
+- **AI infrastructure for agent workloads.** I study how to make inference for multi-turn agents more efficient, with an emphasis on runtime scheduling, cache reuse, and reproducible latency and throughput measurements.
 
 ### Open-source direction · Personal Agent systems
 
@@ -54,5 +59,4 @@ I'm interested in how a local agent should respond when many asynchronous events
 | **2026** | First prize, university student division · 5th National Student Scientific Literacy Outreach Event (第五届全国学生科学素质知识科普活动) |
 | **2025** | **IITC Job Capability Certification** · Industrial Internet Platform Development Engineer (工业互联网平台开发工程师), issued by 工业和信息化部人才交流中心 (Aug 2025) |
 
-**Tools:** Python, PyTorch, OpenCV, Linux, ONNX, TensorRT, OpenVINO, Coze, RAGFlow  
-[Prototypical learning reading list (fork)](https://github.com/Zoraaster1207/Paper-List-for-Prototypical-Learning)
+**Tools:** Python, PyTorch, OpenCV, Linux, ONNX, TensorRT, OpenVINO, Coze, RAGFlow
